@@ -52,14 +52,16 @@ Depending on how long your break is and your individual personality, try the act
 * be social and say hi to a friend or someone around you
 * something that makes you laugh
 
-**Ideas to avoid on a coding break**
+**IDEAS TO AVOID DURING A CODING BREAK**
+
 Pretty much stay away from activities that trigger stress, bad emotions, or that do not actually give your brain a break. 
 * [Social media](https://www.bustle.com/p/taking-a-break-by-looking-at-social-media-doesnt-help-your-mind-reset-a-new-study-says-18682642), because it does not actually give us a mental break 
 * another task that still consumes mental energy like sudoku
 * activities that will put you in a bad mood, like saying hi to someone who is not nice to you
 * activities that will require you to rush or stress during your break to finish them, like wanting to clean all the dirty dishes from last night's dinner in your 5 minute break
 
-**Links and other resources**
+**MORE LINKS**
+
 Here are some more resources that I found relevant when writing this:
 * [Taking Breaks From Studying by Oregon State University](https://success.oregonstate.edu/sites/success.oregonstate.edu/files/LearningCorner/Tools/study_breaks_20.pdf): explains how to know when you need a break, and how to make the break really productive
 
