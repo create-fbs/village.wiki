@@ -1,5 +1,6 @@
 Let's start w/o loops. Let's say that you are doing a banking application and you want to add $100 dollars to your savings account every month (good for you). And you want to do this for six months. Maybe your code would look something like this:
 
+## Without Loops
 ```javascript
 let savings_balance = 200; // This is what we start with
 savings_balance = savings_balance + 100; // For January
@@ -25,6 +26,7 @@ console.log(savings_balance); // This will output 600. Because we added 100, 4 t
 ```
 
 So, you can see that we are doing the same thing over and over. This line savings_balance = savings_balance + 100 is repeated. Sometimes 4 times. Sometimes six.
+
 This can work as long as you know how many times you need to do it when you write your code. If when writing the code you know that you'll only need to add to saving 4 times, you can do it this way.
 
 But now, what if we wanted to ask the user how many times to add to savings? Let's say our app was allowing people to see how much money they have after a certain period of saving. We want them to be able to test 4 months or 6 months or any number of months.
@@ -43,6 +45,7 @@ console.log(savings_balance);
 
 Great. This is where loops are useful. We have to do the same thing some number of times, but we don't know how many times when we run the code. When we run the code, sometimes it'll be 2 times or 100 times, depending on what the user says.
 
+## Pieces of a Loop
 This is how a basic loop works in javascript:
 
 ```javascript
@@ -151,6 +154,7 @@ for (var counter=0; counter < number_of_months; counter++) {
 console.log(savings_balance);
 ```
 
+## An Entire Example
 Piece by piece, here is what the computer is doing:
 
 1. Starting savings of 200 -> `let savings_balance = 200`
@@ -197,6 +201,7 @@ Piece by piece, here is what the computer is doing:
 21. Log the savings_balance -> `console.log(savings_balance);` which should be 500.
 22. The program is over. We're done
 
+## More Resources
 Another great resource is https://www.w3schools.com/js/js_loop_for.asp which explains this and has some things you can use to test the knowledge and play with it.
 
 Loops are hard to wrap your head around, but once you do they are super powerful!
