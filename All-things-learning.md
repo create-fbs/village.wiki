@@ -6,8 +6,10 @@ Learning something new takes time and a lot of mental energy. The more complex o
 Everyone learns differently and a topic that is complex to someone else might be simpler to you. However, it is safe to say that no matter who you are, learning how to code has a lot of abstract concepts that take a very intense amount of mental energy to understand.
 Because our mental energy is limited, it is useful to make sure we are using it in the best way we can (like the expression "work smarter, not harder").
 
-The key is knowing how and when to shift our brain from learning mode into resting mode. Check out this conclusion from psychology research: 
+The key is knowing how and when to shift our brain from learning mode into resting mode:
+
 "A [study from 2012](https://journals.sagepub.com/doi/abs/10.1177/1745691612447308) using brain scans revealed that the brain isn't actually at rest when we take breaks. Instead it is in default mode, a state where the brain works on other tasks crucial to learning like making sense of complex information, consolidating memories, and finding new connections." The quote is from this [2 minute video](https://www.edutopia.org/video/science-behind-brain-breaks) on the topic of taking breaks during the school day.
+
 So how can we take advantage of this default mode in our brains and use it to help us learn better?
 The purpose of this wiki is to create a space where we can discuss the topic and how to best apply it when we are learning to code :)
 
